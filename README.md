@@ -10,7 +10,7 @@
 - **統計データにもとづく基本情報**: 身長・体重・家族構成・年齢層ごとのメディア利用率を JSON にまとめ、重み付き抽選で現実的な人物の属性を作ります。
 - **ローカル AI による人物像の生成**: [Ollama](https://ollama.com) で動く日本語 LLM が、基本情報から職業・性格・趣味・買い物のスタイル・1日の行動を描きます。データを外部に送りません。
 - **ブラウザで操作**: Streamlit で作った 1 画面のアプリです。条件を選んでボタンを押すだけで使えます。
-- **AI なしでも動作**: Ollama がなくても、基本情報の生成と出力は使えます。
+- **AI なしでも動作**: Ollama がなくても、基本情報の生成と出力、保存が行えます。
 - **PDF / Markdown / JSON で出力**: 日本語 PDF は OS に依存しないフォントで作成します。
 
 ## 画面の流れ
@@ -30,7 +30,7 @@
 ### 1. インストール
 
 ```powershell
-git clone https://github.com/<あなたのユーザー名>/persona-generator.git
+git clone https://github.com/mikukubota0726/persona-generator.git
 cd persona-generator
 python -m venv .venv
 .venv\Scripts\activate          # macOS / Linux は source .venv/bin/activate
