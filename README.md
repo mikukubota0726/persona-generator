@@ -3,8 +3,7 @@
 製品開発やマーケティングで使う **ペルソナ（架空の顧客像）** を、
 統計データとローカル AI を組み合わせて自動で作る Web アプリです。
 
-<!-- スクリーンショットを撮ったら docs/images/screenshot.png に保存して、下の行のコメントを外してください -->
-<!-- ![アプリの画面](docs/images/screenshot.png) -->
+[アプリの画面](docs/images/screenshot_1.png)
 
 ## 特徴
 
