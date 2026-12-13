@@ -91,5 +91,7 @@ streamlit run app.py
 
 ## データの出典
 
-<!-- 統計データの出典（例: 総務省「情報通信メディアの利用時間と情報行動に関する調査」など）を書いてください -->
-（出典を記入）
+- e-stat政府統計の総合窓口：https://www.e-stat.go.jp/dbview?sid=0003224177
+- モバイル社会研究所：https://www.moba-ken.jp/project/lifestyle/20240826.html
+- 厚生労働省「平成15年国民生活基礎調査の概況」：https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa03/yougo.html
+
