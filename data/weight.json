@@ -1,0 +1,66 @@
+{
+    "mweight":
+    [
+
+        {
+            "range": 30,
+            "rate": 0.01
+        },
+
+        {
+            "range": 40,
+            "rate": 0.06
+        },
+        {
+            "range": 50,
+            "rate": 0.19
+        },
+        {
+            "range": 60,
+            "rate": 0.31
+        },
+        {
+            "range": 70,
+            "rate": 0.26
+
+        },
+        {
+            "range": 80,
+            "rate": 0.11
+        },
+        {
+            "range": 90,
+            "rate": 0.02
+        }
+    ],
+
+
+    "fweight":
+    [
+        {
+            "range": 30,
+            "rate": 0.06
+        },
+
+        {
+            "range": 40,
+            "rate": 0.27
+        },
+        {
+            "range": 50,
+            "rate": 0.40
+        },
+        {
+            "range": 60,
+            "rate": 0.20
+        },
+        {
+            "range": 70,
+            "rate": 0.03
+        },
+        {
+            "range": 80,
+            "rate": 0.002
+        }
+    ]
+}
